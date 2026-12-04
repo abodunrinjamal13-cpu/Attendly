@@ -1,0 +1,49 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#EFF6FF"/>
+      <stop offset="100%" stop-color="#DBEAFE"/>
+    </linearGradient>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#1D4ED8"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg)"/>
+
+  <circle cx="1080" cy="80" r="220" fill="#BFDBFE" opacity=".35"/>
+  <circle cx="1110" cy="590" r="180" fill="#93C5FD" opacity=".2"/>
+
+  <rect x="88" y="90" width="142" height="142" rx="32" fill="url(#blue)"/>
+  <g transform="translate(99 101) scale(1)">
+    <path d="M52 92 L30 92 Q14 92 14 76 L14 36 Q14 20 30 20 L78 20 Q94 20 94 36 L94 50"
+      fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="31" y="9" width="9" height="20" rx="4.5" fill="#FFFFFF"/>
+    <rect x="68" y="9" width="9" height="20" rx="4.5" fill="#FFFFFF"/>
+    <circle cx="54" cy="46" r="9" fill="#FFFFFF"/>
+    <path d="M36 76 Q36 62 54 62 Q72 62 72 76 Z" fill="#FFFFFF"/>
+    <path d="M60 88 L72 100 L108 54" fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <text x="260" y="153" font-family="Arial, sans-serif" font-size="68" font-weight="800" fill="#0B1F3A">Attend<tspan fill="#2563EB">ly</tspan></text>
+  <text x="92" y="340" font-family="Arial, sans-serif" font-size="58" font-weight="800" fill="#0B1F3A">Simple class attendance.</text>
+  <text x="96" y="410" font-family="Arial, sans-serif" font-size="28" fill="#475569">Create. Share. Collect. Done.</text>
+
+  <rect x="94" y="475" width="250" height="5" rx="2.5" fill="#2563EB"/>
+  <text x="96" y="535" font-family="Arial, sans-serif" font-size="22" font-weight="600" fill="#64748B">A JML.DEV Product</text>
+
+  <rect x="800" y="155" width="300" height="330" rx="28" fill="#FFFFFF" opacity=".92"/>
+  <rect x="830" y="190" width="240" height="54" rx="12" fill="#EFF6FF"/>
+  <circle cx="858" cy="217" r="10" fill="#2563EB"/>
+  <rect x="880" y="209" width="125" height="14" rx="7" fill="#93C5FD"/>
+  <rect x="830" y="270" width="240" height="62" rx="12" fill="#F8FAFC"/>
+  <circle cx="860" cy="301" r="13" fill="#DBEAFE"/>
+  <path d="M853 301 L858 306 L868 295" fill="none" stroke="#2563EB" stroke-width="3" stroke-linecap="round"/>
+  <rect x="885" y="292" width="125" height="12" rx="6" fill="#CBD5E1"/>
+  <rect x="830" y="350" width="240" height="62" rx="12" fill="#F8FAFC"/>
+  <circle cx="860" cy="381" r="13" fill="#DBEAFE"/>
+  <path d="M853 381 L858 386 L868 375" fill="none" stroke="#2563EB" stroke-width="3" stroke-linecap="round"/>
+  <rect x="885" y="372" width="105" height="12" rx="6" fill="#CBD5E1"/>
+  <rect x="830" y="435" width="240" height="24" rx="12" fill="#2563EB"/>
+</svg>

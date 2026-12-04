@@ -1,0 +1,39 @@
+{
+  "version": "5",
+  "redirects": {
+    "https://esm.sh/@supabase/supabase-js@2": "https://esm.sh/@supabase/supabase-js@2.119.1"
+  },
+  "remote": {
+    "https://esm.sh/@supabase/supabase-js@2.119.1": "84e7da897edf23babb7c19c9966078105e7e9e1d84059206b68aa2e0e2f34a57"
+  },
+  "workspace": {
+    "packageJson": {
+      "dependencies": [
+        "npm:@eslint/js@^10.0.1",
+        "npm:@supabase/supabase-js@^2.119.0",
+        "npm:@tailwindcss/vite@^4.3.5",
+        "npm:@types/file-saver@^2.0.7",
+        "npm:@types/node@^24.19.2",
+        "npm:@types/react-dom@^19.3.0",
+        "npm:@types/react@^19.3.0",
+        "npm:@vitejs/plugin-react@^6.1.2",
+        "npm:docx-preview@~0.4.1",
+        "npm:docx@^9.15.4",
+        "npm:eslint-plugin-react-hooks@^7.1.1",
+        "npm:eslint-plugin-react-refresh@~0.5.7",
+        "npm:eslint@^10.14.0",
+        "npm:file-saver@^2.0.5",
+        "npm:globals@^17.13.0",
+        "npm:lucide-react@^1.74.0",
+        "npm:react-dom@^19.3.1",
+        "npm:react-pdf@^11.1.0",
+        "npm:react@^19.3.1",
+        "npm:sharp@~0.35.5",
+        "npm:tailwindcss@^4.3.5",
+        "npm:typescript-eslint@^8.72.1",
+        "npm:typescript@~6.0.3",
+        "npm:vite@^8.3.6"
+      ]
+    }
+  }
+}

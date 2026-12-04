@@ -1,0 +1,80 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+.vercel
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Local backups and archives
+backups/
+*.zip
+*.bak
+
+# Generated and deployment files
+.vercel/
+dist/
+node_modules/
+
+# Private database inspection
+remote_schema.sql
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Old development copies
+revision-package/
+
+
+# Supabase local temporary state
+supabase/.temp/
+
+# All backup variants
+*.bak
+*.backup
+*.before-*
+*.daily-backup
+*.promo-backup
+
+# Local database dumps and inspection
+remote_schema.sql
+
+
+# Local development scripts and generated artifacts
+apply-*.py
+integrate-*.ps1
+inspect-*.sql
+test-*.sql
+*.backup
+*.bak
+
+
+# Backup copies stored alongside source files
+*.daily-trial-backup
+*.revision-backup
+

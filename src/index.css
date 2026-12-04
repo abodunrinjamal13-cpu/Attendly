@@ -1,0 +1,82 @@
+@import "tailwindcss";
+
+:root {
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #252D3A;
+  background: #F4F5F8;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  color-scheme: light;
+
+  --attendly-primary: #172F59;
+  --attendly-accent: #4779C8;
+  --attendly-background: #F4F5F8;
+  --attendly-surface: #FCFCFD;
+  --attendly-text: #252D3A;
+  --attendly-muted: #7B8494;
+  --attendly-border: #E5E8EF;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  min-width: 320px;
+  overflow: hidden;
+  background: var(--attendly-background);
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+::selection {
+  background: #DCE7F8;
+  color: var(--attendly-primary);
+}
+
+:focus-visible {
+  outline: 3px solid #9BB9E8;
+  outline-offset: 3px;
+}
+
+.app-shell {
+  width: 100%;
+  height: 100vh;
+  height: 100dvh;
+  background: var(--attendly-background);
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #C9D1DF transparent;
+}
+
+*::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+*::-webkit-scrollbar-thumb {
+  background: #C9D1DF;
+  border-radius: 20px;
+}
